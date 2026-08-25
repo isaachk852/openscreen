@@ -5,6 +5,7 @@ import { installBrowserShims } from "./native/browserShim";
 
 installBrowserShims();
 
+import { AiReelsLauncher } from "./components/ai-edition/AiReelsLauncher";
 import { CountdownOverlay } from "./components/launch/CountdownOverlay.tsx";
 import { LaunchWindow } from "./components/launch/LaunchWindow";
 import { NotesWindow } from "./components/launch/NotesWindow.tsx";
@@ -144,6 +145,7 @@ export default function App() {
 								}
 							>
 								<VideoEditorEntry />
+								<AiReelsLauncher />
 								<ShortcutsConfigDialog />
 								<ProviderSettingsDialog />
 							</Suspense>
